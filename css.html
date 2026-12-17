@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CSS fundamentals with interactive styling demonstrations.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <title>CSS | Sarobar Adhikari</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span><span>Sarobar Adhikari<span class="brand-dot">.</span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link " href="full-stack.html">Full Stack</a></li>
+<li class="nav-item"><a class="nav-link " href="html.html">HTML</a></li>
+<li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+<li class="nav-item"><a class="nav-link " href="bootstrap.html">Bootstrap</a></li>
+<li class="nav-item"><a class="nav-link " href="javascript.html">JavaScript</a></li></ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+<section class="page-hero"><div class="container"><p class="eyebrow"><span></span> 03 / CSS</p><h1>Shape the page<br><em>with CSS.</em></h1><p>CSS controls how HTML elements look, how they are positioned and how a layout adapts to different screen sizes.</p></div></section>
+<section class="section section-white"><div class="container narrow-content">
+<div class="section-kicker"><span>01</span> CSS FUNDAMENTALS</div>
+<h2 class="content-title">What is CSS?</h2>
+<p class="body-copy">CSS stands for Cascading Style Sheets. It is used to style HTML elements. A CSS rule contains a selector and a declaration block. Each declaration has a property and a value.</p>
+<div class="code-window"><div class="code-window-head"><span>CSS</span><span>STYLE RULE</span></div><pre><code>.profile-card {
+  background: #f1eee6;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.profile-card h2 {
+  color: #315c4b;
+}</code></pre></div>
+<h2 class="content-title">The CSS box model</h2>
+<p class="body-copy">Every element can be understood as a box made up of content, padding, border and margin. Adjust the controls to see how the sample changes.</p>
+<div class="demo-panel">
+<div class="range-grid">
+<label for="pad">Padding <output id="pad-v">20</output>px<input id="pad" type="range" min="0" max="48" value="20"></label>
+<label for="mar">Margin <output id="mar-v">12</output>px<input id="mar" type="range" min="0" max="36" value="12"></label>
+<label for="bor">Border <output id="bor-v">3</output>px<input id="bor" type="range" min="0" max="12" value="3"></label>
+<label for="rad">Corner radius <output id="rad-v">8</output>px<input id="rad" type="range" min="0" max="36" value="8"></label>
+</div>
+<div class="box-stage"><div id="box-demo">This is the content area. Change the controls to adjust the box model.</div></div>
+<pre class="small-code" id="box-css"></pre>
+</div>
+<h2 class="content-title">CSS selectors</h2>
+<p class="body-copy">Selectors identify which HTML elements a style rule should affect. Choose a selector to highlight the matching elements.</p>
+<div class="demo-panel">
+<label for="selector-choice" class="form-label">Choose a selector</label>
+<select id="selector-choice" class="form-select demo-select"><option value="p">p — all paragraphs</option><option value=".highlightable">.highlightable — matching class</option><option value="#selector-title">#selector-title — matching ID</option><option value="strong">strong — bold text</option></select>
+<div class="selector-stage" id="selector-stage"><h3 id="selector-title">A sample heading</h3><p class="highlightable">First sample paragraph with a <strong>bold phrase</strong>.</p><p>Second sample paragraph.</p><div class="highlightable">A separate element using the same class.</div></div>
+<p class="demo-result" id="selector-out" aria-live="polite"></p>
+</div>
+<h2 class="content-title">Layout techniques</h2>
+<p class="body-copy">Block layout places elements in normal document flow. Flexbox is useful for arranging items along one axis, while CSS Grid is useful for arranging items in rows and columns.</p>
+<div class="demo-panel">
+<div class="button-set"><button type="button" class="btn btn-outline-dark btn-sm" data-layout="block">Block</button><button type="button" class="btn btn-outline-dark btn-sm" data-layout="flex">Flexbox</button><button type="button" class="btn btn-outline-dark btn-sm" data-layout="grid">Grid</button></div>
+<div class="lay-stage lay-block" id="layout-stage"><div class="item">One</div><div class="item">Two</div><div class="item">Three</div></div>
+<pre class="small-code" id="layout-css">.container {
+  display: block;
+}</pre>
+</div>
+<h2 class="content-title">Responsive layouts</h2>
+<p class="body-copy">Responsive design allows a page to adapt to different viewport sizes. Change the preview width to see how the layout changes.</p>
+<div class="demo-panel">
+<div class="button-set"><button type="button" class="btn btn-outline-dark btn-sm" data-width="100%">Wide</button><button type="button" class="btn btn-outline-dark btn-sm" data-width="70%">Medium</button><button type="button" class="btn btn-outline-dark btn-sm" data-width="42%">Narrow</button></div>
+<div class="rwd-wrap" id="rwd-wrap"><div class="rwd-grid"><div>Column 1</div><div>Column 2</div><div>Column 3</div></div></div>
+</div>
+
+</div></section>
+</main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="index.html"><span>Sarobar Adhikari<span class="footer-brand-dot">.</span></span><span class="brand-mark footer-brand-mark">S</span></a>
+      <p>© 2026 Sarobar Adhikari. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js?v=3"></script>
+</body>
+</html>

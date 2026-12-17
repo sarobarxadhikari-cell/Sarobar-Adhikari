@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JavaScript fundamentals and interactive demonstrations.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <title>JavaScript | Sarobar Adhikari</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span><span>Sarobar Adhikari<span class="brand-dot"></span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link " href="full-stack.html">Full Stack</a></li>
+<li class="nav-item"><a class="nav-link " href="html.html">HTML</a></li>
+<li class="nav-item"><a class="nav-link " href="css.html">CSS</a></li>
+<li class="nav-item"><a class="nav-link " href="bootstrap.html">Bootstrap</a></li>
+<li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li></ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+<section class="page-hero"><div class="container"><p class="eyebrow"><span></span> 05 / JAVASCRIPT</p><h1>Make the page<br><em>respond to people.</em></h1><p>JavaScript adds behaviour to web pages. It can respond to events, work with data and update what the visitor sees.</p></div></section>
+<section class="section section-white"><div class="container narrow-content">
+<div class="section-kicker"><span>01</span> JAVASCRIPT FUNDAMENTALS</div>
+<h2 class="content-title">What is JavaScript?</h2>
+<p class="body-copy">JavaScript is a programming language used to add behaviour to web pages. It can respond to user actions, validate form input, calculate values and change HTML content through the Document Object Model (DOM).</p>
+<h2 class="content-title">Variables and data types</h2>
+<p class="body-copy">Variables store information. <code>let</code> is used when a value may change, while <code>const</code> is used when a variable should not be reassigned. JavaScript includes data types such as strings, numbers and booleans.</p>
+<div class="code-window"><div class="code-window-head"><span>JAVASCRIPT</span><span>VARIABLES</span></div><pre><code>let playerName = "Jordan";
+const runs = 56;
+const reachedHalfCentury = runs >= 50;
+
+console.log(playerName);
+console.log(reachedHalfCentury);</code></pre></div>
+<div class="demo-panel">
+<h3 class="demo-heading">Try variables</h3>
+<div class="row g-3"><div class="col-sm-6"><label for="var-name" class="form-label">Name</label><input id="var-name" class="form-control" value="Jordan"></div><div class="col-sm-6"><label for="var-runs" class="form-label">Runs scored</label><input id="var-runs" class="form-control" type="number" min="0" max="300" value="56"></div></div>
+<button type="button" id="var-run" class="btn btn-accent mt-3">Run the example</button><pre class="small-code mt-3" id="var-out" aria-live="polite">Your variable output will appear here.</pre>
+</div>
+<h2 class="content-title">Functions</h2>
+<p class="body-copy">A function is a reusable block of code that performs a task. It can accept parameters and return a result.</p>
+<div class="demo-panel">
+<label for="fn-name" class="form-label">Enter a name</label><input id="fn-name" class="form-control demo-input" value="Jordan"><button type="button" id="fn-run" class="btn btn-accent mt-3">Create a greeting</button><p id="fn-out" class="demo-result" aria-live="polite">Your greeting will appear here.</p>
+</div>
+<h2 class="content-title">Events and event listeners</h2>
+<p class="body-copy">An event listener waits for an event, such as a click or key press, and runs a function when that event occurs. Try interacting with the box.</p>
+<div class="demo-panel">
+<div id="event-box" class="event-box" tabindex="0" role="button" aria-label="Interactive event demonstration">Click, hover over or focus this box, then press a key.</div>
+<pre class="small-code mt-3" id="event-log" aria-live="polite">Event messages will appear here.</pre>
+</div>
+<h2 class="content-title">DOM manipulation</h2>
+<p class="body-copy">The DOM represents a web page as objects that JavaScript can access and change. This example adds items to a list and lets you remove them.</p>
+<div class="demo-panel">
+<form id="todo-form"><label for="todo-input" class="form-label">New list item</label><div class="input-group"><input id="todo-input" class="form-control" maxlength="70" placeholder="Type an item"><button class="btn btn-accent" type="submit">Add item</button></div><p class="form-feedback" id="todo-msg" aria-live="polite"></p></form>
+<ul class="todo-list" id="todo-list"><li><span>Practise JavaScript</span><button type="button" class="btn btn-sm btn-outline-danger" disabled>Example</button></li></ul>
+</div>
+<h2 class="content-title">A small counter</h2>
+<p class="body-copy">The counter demonstrates how a click event can call a function and update the page content.</p>
+<div class="counter-panel"><span class="mini-label">CURRENT COUNT</span><strong id="count-view">0</strong><div class="button-set justify-content-center"><button type="button" class="btn btn-accent" id="count-up">Add one</button><button type="button" class="btn btn-outline-light" id="count-down">Subtract one</button><button type="button" class="btn btn-outline-light" id="count-reset">Reset</button></div></div>
+
+</div></section>
+</main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="index.html"><span>Sarobar Adhikari<span class="footer-brand-dot">.</span></span><span class="brand-mark footer-brand-mark">S</span></a>
+      <p>© 2026 Sarobar Adhikari. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js?v=3"></script>
+</body>
+</html>

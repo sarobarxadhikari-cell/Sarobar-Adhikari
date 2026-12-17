@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Full Stack Development explanation and request-response demonstration.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <title>Full Stack Development | Sarobar Adhikari</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span><span>Sarobar Adhikari<span class="brand-dot">.</span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavigation">
+        <ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" href="full-stack.html">Full Stack</a></li>
+<li class="nav-item"><a class="nav-link " href="html.html">HTML</a></li>
+<li class="nav-item"><a class="nav-link " href="css.html">CSS</a></li>
+<li class="nav-item"><a class="nav-link " href="bootstrap.html">Bootstrap</a></li>
+<li class="nav-item"><a class="nav-link " href="javascript.html">JavaScript</a></li></ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+<section class="page-hero"><div class="container"><p class="eyebrow"><span></span> 01 / FULL STACK DEVELOPMENT</p><h1>How a website<br><em>works as a whole.</em></h1><p>Full-stack development brings together the user-facing interface, the server-side application and the data a website needs to store.</p></div></section>
+<section class="section section-white">
+<div class="container narrow-content">
+  <div class="section-kicker"><span>01</span> UNDERSTANDING FULL STACK</div>
+  <h2 class="content-title">What is full-stack development?</h2>
+  <p class="body-copy">Full-stack development is the process of designing, building and maintaining every major part of a web application. A full-stack developer understands how the client, server, application logic, APIs and database work together to deliver a complete user experience.</p>
+  <p class="body-copy">The front end runs in the browser and presents content, styling and interaction. The back end runs on a server, receives requests, applies rules and communicates with a database. The database stores information so it remains available after the user closes the browser.</p>
+  <p class="body-copy">A full-stack developer does not necessarily use every technology at the same level. The important skill is understanding the responsibilities of each layer and how data moves between them.</p>
+  <h2 class="content-title">Responsibilities of each layer</h2>
+  <div class="definition-grid">
+    <div><strong>Client / Front end</strong><code>HTML · CSS · JavaScript</code><p>Structures content, creates the visual interface, validates basic input and sends requests to the server.</p></div>
+    <div><strong>Server / Back end</strong><code>Routes · Logic · Security</code><p>Receives requests, verifies users, applies rules, processes data and sends a response.</p></div>
+    <div><strong>API</strong><code>HTTP · JSON · Endpoints</code><p>Provides a consistent way for the front end and back end to exchange structured information.</p></div>
+    <div><strong>Database</strong><code>Tables · Queries · Records</code><p>Stores and organises persistent data such as accounts, tasks or products.</p></div>
+  </div>
+  <h2 class="content-title">The three main parts</h2>
+  <p class="body-copy">Select each part of the diagram to read what it does.</p>
+  <div class="flow-diagram">
+    <button class="flow-box on" data-part="frontend" aria-pressed="true"><span>01</span><strong>Front end</strong><small>Browser and interface</small></button>
+    <div class="flow-connector"><span>Requests ↕ Responses</span></div>
+    <button class="flow-box" data-part="backend" aria-pressed="false"><span>02</span><strong>Back end</strong><small>Server and application logic</small></button>
+    <div class="flow-connector"><span>Reads ↕ Writes</span></div>
+    <button class="flow-box" data-part="database" aria-pressed="false"><span>03</span><strong>Database</strong><small>Stored information</small></button>
+  </div>
+  <div class="explain-panel" id="flow-explain" aria-live="polite"><strong>Front end.</strong> What the visitor sees and clicks: HTML for structure, CSS for styling, JavaScript for behaviour. It runs in the browser and asks the back end for data.</div>
+  <h2 class="content-title">How a request travels through an application</h2>
+  <p class="body-copy">A typical interaction follows a clear sequence. Understanding this lifecycle shows how the separate technologies become one working application.</p>
+  <ol class="definition-list">
+    <li><strong>User action:</strong> A visitor submits a form or selects a button in the browser.</li>
+    <li><strong>Client request:</strong> JavaScript sends an HTTP request to a specific API endpoint.</li>
+    <li><strong>Server processing:</strong> The back end receives the request, validates the data and applies application rules.</li>
+    <li><strong>Database operation:</strong> The server reads or writes the required information using a database query.</li>
+    <li><strong>Response:</strong> The server returns a status code and data, usually in JSON format.</li>
+    <li><strong>Interface update:</strong> The front end displays the returned data or an understandable error message.</li>
+  </ol>
+  <div class="note-panel"><strong>Example request:</strong><p><code>POST /tasks</code> sends a new task to the server. A successful request may return <code>201 Created</code>, while invalid input may return <code>400 Bad Request</code>.</p></div>
+  <h2 class="content-title">Example: adding a task</h2>
+  <p class="body-copy">The demonstration below models the complete client-to-server flow. The browser creates a request, the JavaScript function behaves like a back end, and an in-memory array behaves like a temporary database. It is a learning simulation rather than a deployed server application, so no data is stored permanently.</p>
+  <form id="sim-form" class="demo-panel">
+    <label for="sim-title" class="form-label">New task</label>
+    <div class="input-group"><input id="sim-title" class="form-control" type="text" maxlength="70" placeholder="For example, practise CSS grid"><button class="btn btn-accent" type="submit">Send request</button></div>
+    <button class="btn btn-outline-dark btn-sm mt-3" type="button" id="sim-load">Send GET request</button>
+    <div class="simulation-output"><p class="mini-label">REQUEST / RESPONSE LOG</p><pre id="sim-log" aria-live="polite">Select "Send GET request" or add a task to see the simulated request and response.</pre></div>
+    <p class="mini-label mt-3">CURRENT TEMPORARY DATA</p><ul class="sim-list" id="sim-list"><li>Practise flexbox layouts</li><li>Build one small JavaScript feature</li></ul>
+  </form>
+  <h2 class="content-title">Common full-stack development workflow</h2>
+  <p class="body-copy">A developer usually plans the user interface and data requirements, creates the front end, defines API routes, implements server-side validation and connects a database. The application is then tested at each layer, checked for security and accessibility, and deployed so users can access it.</p>
+  <div class="definition-grid">
+    <div><strong>Plan</strong><code>Requirements · Data · UI</code><p>Define the problem, expected behaviour and information that must be stored.</p></div>
+    <div><strong>Build</strong><code>Client · API · Database</code><p>Implement the interface, server logic and persistent data storage.</p></div>
+    <div><strong>Test</strong><code>Input · Errors · Responses</code><p>Check valid and invalid requests, edge cases and user experience.</p></div>
+    <div><strong>Deploy</strong><code>Hosting · Monitoring · Updates</code><p>Publish the application, monitor its behaviour and improve it over time.</p></div>
+  </div>
+  <h2 class="content-title">Key terms</h2>
+  <ul class="definition-list"><li><strong>Client:</strong> the browser or application that makes a request.</li><li><strong>Server:</strong> a system that receives requests and processes application logic.</li><li><strong>API:</strong> a defined way for software components to communicate.</li><li><strong>HTTP:</strong> the protocol used to transfer requests and responses across the web.</li><li><strong>JSON:</strong> a text format commonly used to exchange structured data between client and server.</li><li><strong>Database:</strong> a system that stores and manages persistent information.</li><li><strong>Authentication:</strong> confirming a user's identity before allowing protected actions.</li><li><strong>Validation:</strong> checking that submitted data is present, correctly formatted and safe to process.</li></ul>
+</div></section>
+</main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="index.html"><span>Sarobar Adhikari<span class="footer-brand-dot">.</span></span><span class="brand-mark footer-brand-mark">S</span></a>
+      <p>© 2026 Sarobar Adhikari. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js?v=3"></script>
+</body>
+</html>
